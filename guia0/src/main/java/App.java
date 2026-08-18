@@ -119,7 +119,9 @@ public class App {
     números enteros. Realizar variantes con arreglos ya inicializados e ingreso
     por teclado.
     */
+    public static void calcularPromedio(){
 
+    }
     /*
     20. Realizar un programa Java que solicite un número al usuario y calcule la
     suma de todos los números naturales, hasta el número recibido inclusive.
